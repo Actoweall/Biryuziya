@@ -46,5 +46,8 @@ TARGET_CPU=native bash tools/build_android.sh &&
 termux-wake-unlock
 
 
+Сборка на Линукс
+
+
 flatpak run --filesystem=home --command=sh org.freedesktop.Sdk//24.08 -c "$(which rustc) --edition 2024 -O main.rs -o Reality"
 export PATH="$HOME/.cargo/bin:$PATH"; flatpak run --filesystem=home --command=sh org.freedesktop.Sdk//24.08 -c "$(which rustc) --edition 2024 -O main.rs -o Reality"
